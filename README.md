@@ -28,7 +28,7 @@ Add mychannel:
 
 Add simple chaincode to channel:
 
-./network.sh deployCC -ccn simple -ccp /home/suman/Downloads/caliper-benchmarks/src/fabric/samples/marbles/go -ccl go
+./network.sh deployCC -ccn simple -ccp /home/......./Downloads/caliper-benchmarks/src/fabric/samples/marbles/go -ccl go
 
 Invoke chain code:
 
